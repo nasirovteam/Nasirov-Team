@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hüseyn Fit — Online Coaching</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111;line-height:1.6}
+    header{padding:16px 24px;background:#111;color:#fff;text-align:center;font-size:20px;font-weight:bold}
+    .hero{padding:32px 24px;text-align:center}
+    .hero h1{font-size:26px;margin-bottom:12px}
+    .hero p{color:#444;margin-bottom:20px}
+    .btn{background:#ff5a5f;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold}
+    section{padding:28px 24px}
+    h2{text-align:center;margin-bottom:16px}
+    .card{border:1px solid #eee;border-radius:8px;padding:16px;margin-bottom:12px}
+    footer{padding:20px;text-align:center;font-size:14px;color:#666;border-top:1px solid #eee}
+  </style>
+</head>
+<body>
+  <header>Hüseyn Fit Online Coaching</header>
+
+  <div class="hero">
+    <h1>Online Fitness və Qidalanma Planları</h1>
+    <p>Çəki artırmaq, yağ azaltmaq və yarış hazırlığı üçün fərdi proqramlar. Tam nəzarət, hər həftə izləmə!</p>
+    <a class="btn" href="#xidmet">Proqram Seç</a>
+  </div>
+
+  <section id="xidmet">
+    <h2>Paketlər</h2>
+    <div class="card">
+      <h3>🏋️ 1:1 Online Coaching</h3>
+      <p>İdman + Qidalanma planı, hər həftə yenilənmə və dəstək.</p>
+      <b>70 AZN / ay</b>
+    </div>
+    <div class="card">
+      <h3>🍽️ Qidalanma Planı</h3>
+      <p>Fərdi kalori və makroya əsaslanan 4 öyünlük plan.</p>
+      <b>40 AZN</b>
+    </div>
+    <div class="card">
+      <h3>💪 İdman Planı</h3>
+      <p>Zalda və ya evdə — məqsədinə uyğun hərəkət proqramı.</p>
+      <b>40 AZN</b>
+    </div>
+    <div style="text-align:center;margin-top:18px;">
+      <a class="btn" href="#elaqe">Mənə Yaz</a>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Fitness Məlumatları</h2>
+    <div class="card">
+      <h3>Kreatin saç tökürmü?</h3>
+      <p>Əslində yox — elmi araşdırmalara görə kreatin DHT-ni artırmır, lakin genetik həssas insanlar üçün fərqli ola bilər.</p>
+    </div>
+    <div class="card">
+      <h3>Yağ yandırmaq üçün səhv yanaşmalar</h3>
+      <p>“3 hərəkətlə bütün yağları yandır” videoları doğru deyil. Kalori kəsiri — yeganə effektiv üsuldur.</p>
+    </div>
+  </section>
+
+  <section id="elaqe">
+    <h2>Əlaqə</h2>
+    <p style="text-align:center;">Mənimlə əlaqə saxla və fərdi plan üçün yaz:</p>
+    <p style="text-align:center;">
+      📩 <a href="mailto:huseynfit@gmail.com">huseynfit@gmail.com</a><br>
+      📱 <a href="https://wa.me/994501112233" target="_blank">WhatsApp ilə yaz</a>
+    </p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Hüseyn Fit · Bütün hüquqlar qorunur
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
